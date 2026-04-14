@@ -1,0 +1,6 @@
+# OpenAPI configuration
+package: client
+output: vikunja.gen.go
+generate:
+  models: true
+  client: true
